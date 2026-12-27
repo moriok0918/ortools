@@ -1,0 +1,87 @@
+{
+  "status": "OPTIMAL",
+  "solve_seconds": 0.0233,
+  "assignments": [
+    {
+      "task": "顧問先面談の準備（壬社）",
+      "hours": 3,
+      "staff": "A（税務・上級）",
+      "day": "月",
+      "deadline": "月",
+      "cost": 1
+    },
+    {
+      "task": "月次チェック（甲社）",
+      "hours": 4,
+      "staff": "B（会計）",
+      "day": "月",
+      "deadline": "水",
+      "cost": 1
+    },
+    {
+      "task": "年末調整の確認（庚社）",
+      "hours": 4,
+      "staff": "C（給与）",
+      "day": "月",
+      "deadline": "金",
+      "cost": 1
+    },
+    {
+      "task": "証憑整理（乙社）",
+      "hours": 3,
+      "staff": "D（補助）",
+      "day": "月",
+      "deadline": "火",
+      "cost": 1
+    },
+    {
+      "task": "資料依頼文の作成（戊社）",
+      "hours": 2,
+      "staff": "D（補助）",
+      "day": "月",
+      "deadline": "月",
+      "cost": 1
+    },
+    {
+      "task": "申告書下書き（丁社）",
+      "hours": 5,
+      "staff": "A（税務・上級）",
+      "day": "火",
+      "deadline": "金",
+      "cost": 1
+    },
+    {
+      "task": "経費精算チェック（癸社）",
+      "hours": 3,
+      "staff": "B（会計）",
+      "day": "火",
+      "deadline": "火",
+      "cost": 1
+    },
+    {
+      "task": "給与計算（丙社）",
+      "hours": 3,
+      "staff": "C（給与）",
+      "day": "火",
+      "deadline": "木",
+      "cost": 1
+    },
+    {
+      "task": "残高突き合わせ（辛社）",
+      "hours": 3,
+      "staff": "A（税務・上級）",
+      "day": "水",
+      "deadline": "水",
+      "cost": 2
+    },
+    {
+      "task": "売上集計（己社）",
+      "hours": 4,
+      "staff": "B（会計）",
+      "day": "水",
+      "deadline": "木",
+      "cost": 1
+    }
+  ],
+  "total_cost": 11
+}
